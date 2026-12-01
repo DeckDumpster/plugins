@@ -1,0 +1,1 @@
+after_landing = "nothing: this repository deploys nothing; the Claude Code plugin installer reads .claude-plugin/marketplace.json from GitHub at origin/main"
