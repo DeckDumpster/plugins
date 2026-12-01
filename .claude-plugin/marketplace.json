@@ -11,6 +11,14 @@
         "repo": "DeckDumpster/swu-cube"
       },
       "description": "Build a Star Wars: Unlimited Jumpstart cube from your dumpstar collection"
+    },
+    {
+      "name": "mtg-cube",
+      "source": {
+        "source": "github",
+        "repo": "DeckDumpster/mtg-cube"
+      },
+      "description": "Build and check a Magic: The Gathering jumpstart cube from your deckdumpster collection"
     }
   ]
 }
